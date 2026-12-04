@@ -1,6 +1,6 @@
 cask "rostrum" do
-  version "3.9.0"
-  sha256 "7c94a429a8de022f0343d64c5f4fbcc9393bb68ac872bfbce6fdeac27afa211f"
+  version "3.10.0"
+  sha256 "990d489620b1d4a83901597a9f4d9e10de6de4f00db817f729943d98dbd41f54"
 
   url "https://github.com/hqn07/rostrum/releases/download/v#{version}/Rostrum-#{version}.dmg"
   name "Rostrum"
